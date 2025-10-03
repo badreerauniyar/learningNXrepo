@@ -1,0 +1,19 @@
+# Ignore node modules (we install fresh inside container)
+node_modules
+
+# Ignore build output
+dist
+
+# Git files
+.git
+.gitignore
+
+# Dockerfiles (optional, prevents copying itself)
+Dockerfile
+
+# Nx cache
+.nx
+
+# IDE/editor folders
+.vscode
+.idea

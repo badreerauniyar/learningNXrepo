@@ -1,0 +1,14 @@
+services:
+  user-service:
+    build:
+      context: ./        # root of repo
+      dockerfile: apps/backend/user-service/Dockerfile
+    ports:
+      - "3000:3000"
+
+  product-service:
+    build:
+      context: ./
+      dockerfile: apps/backend/product-service/Dockerfile
+    ports:
+      - "3001:3001"
